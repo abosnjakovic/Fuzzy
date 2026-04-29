@@ -1,6 +1,6 @@
 {
   "name": "fuzzy",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Fuzzy tab, history, and bookmark switcher for Chrome and Brave — tiling-WM style with 1-9 quick jump.",
   "private": false,
   "type": "module",
