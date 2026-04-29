@@ -1,0 +1,66 @@
+{
+  "name": "fuzzy",
+  "version": "0.0.1",
+  "description": "Fuzzy tab, history, and bookmark switcher for Chrome and Brave — tiling-WM style with 1-9 quick jump.",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "author": "Adam Bosnjakovic <adam@adimension.io>",
+  "homepage": "https://github.com/abosnjakovic/Fuzzy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abosnjakovic/Fuzzy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abosnjakovic/Fuzzy/issues"
+  },
+  "keywords": [
+    "chrome-extension",
+    "brave",
+    "fuzzy-search",
+    "tab-switcher",
+    "productivity",
+    "preact",
+    "manifest-v3"
+  ],
+  "packageManager": "bun@1.3.11",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check . && tsc --noEmit",
+    "prepare": "lefthook install || true"
+  },
+  "dependencies": {
+    "fuse.js": "^7.0.0",
+    "preact": "^10.22.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@commitlint/cli": "^19.6.0",
+    "@commitlint/config-conventional": "^19.6.0",
+    "@crxjs/vite-plugin": "^2.0.0-beta.25",
+    "@playwright/test": "^1.49.0",
+    "@preact/preset-vite": "^2.9.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/preact": "^3.2.4",
+    "@types/chrome": "^0.0.268",
+    "@types/node": "^24.0.0",
+    "@vitest/coverage-v8": "^2.1.8",
+    "@vitest/ui": "^2.1.8",
+    "jsdom": "^25.0.1",
+    "lefthook": "^1.10.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.3.0",
+    "vitest": "^2.1.8"
+  }
+}

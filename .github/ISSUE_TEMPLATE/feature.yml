@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a change or addition.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the use case, not the implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach (optional)
+      description: A sketch of how it might work, if you have one.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: I have read the Roadmap section in the README and this isn't already listed.
+        - label: This change does not require analytics, telemetry, or remote calls.

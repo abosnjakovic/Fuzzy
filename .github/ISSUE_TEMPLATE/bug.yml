@@ -1,0 +1,44 @@
+name: Bug report
+description: Something isn't working the way it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected, what you got.
+      placeholder: |
+        1. Open the switcher with Alt+Space
+        2. Press 'f'
+        3. ...
+        Expected: ...
+        Actual: ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser + version
+      placeholder: Brave 1.65 / Chrome 121
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: macOS 14.4 / Windows 11 / Ubuntu 24.04
+    validations:
+      required: true
+  - type: input
+    id: extension-version
+    attributes:
+      label: Fuzzy version
+      placeholder: 0.0.1
+    validations:
+      required: true
+  - type: textarea
+    id: console
+    attributes:
+      label: Console output
+      description: Anything in the popup's DevTools console or service-worker logs.
+      render: shell
